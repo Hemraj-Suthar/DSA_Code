@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Stack {
+            constructor(maxLength) {
+                this.stack = [10, 20];
+                this.maxLength = maxLength;
+            }
+
+            pop() {
+                if (this.stack.length === 0) {
+                    console.log("Stack Underflow");
+                    return null;
+                }
+
+                const poppedValue = this.stack.pop()
+                console.log(`${poppedValue} popped from stack.`);
+                return poppedValue;
+            }
+
+            print() {
+                console.log("Stack contents:", this.stack);
+            }
+        }
+
+        const myStack = new Stack()
+        myStack.pop()
+        myStack.pop()
+        myStack.pop()
+        myStack.print()
+    </script>
+</body>
+</html>

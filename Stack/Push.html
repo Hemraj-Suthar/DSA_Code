@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Stack {
+            constructor(maxLength) {
+                this.stack = [];
+                this.maxLength = maxLength;
+            }
+
+            push(value) {
+                if (this.stack.length >= this.maxLength) {
+                    console.log("Stack Overflow");
+                    return;
+                }
+                this.stack.push(value);
+                console.log(`${value} pushed to stack.`);
+            }
+
+            print() {
+                console.log("Stack contents:", this.stack);
+            }
+        }
+
+        const myStack = new Stack(4)
+        myStack.push(10)
+        myStack.push(20)
+        myStack.push(30)
+        myStack.push(40)
+        myStack.push(50)
+        myStack.print()
+    </script>
+</body>
+</html>

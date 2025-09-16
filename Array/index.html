@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const array = [2, 20, 10, 3, 8, 8, 15, 4, 20, 25, 35, 18]
+        console.log("array: ", array);
+        
+        let minVal = array[0]
+
+        for (let i = 0; i < array.length; i++) {
+            if (array[i] < minVal) {
+                minVal = array[i]
+            }
+        }
+
+        console.log("Lowest value of array", minVal);
+
+        let highValue = array[0]
+
+        for (let i = 0; i < array.length; i++) {
+            if (array[i] > highValue) {
+                highValue = array[i]
+            }
+        }
+
+        console.log("Highest value of array", highValue);
+
+        let uniqueArray = [];
+
+        for (let i = 0; i < array.length; i++) {
+            if (!uniqueArray.includes(array[i])) {
+                uniqueArray.push(array[i]);
+            }
+        }
+
+        console.log(uniqueArray);
+        
+    </script>
+</body>
+</html>
+
+
+
+
+
+
